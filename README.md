@@ -3,34 +3,6 @@
 > An interactive Tableau dashboard analyzing **9,994 orders** across 4 years, 3 product categories, 4 US regions, and 3 customer segments — surfacing revenue trends, profitability gaps, discount risks, and regional performance.
 
 ![Dashboard Preview](Sales_Dashbaord.png)
-
----
-
-## 📁 Repository Structure
-
-```
-superstore-sales-dashboard/
-│
-├── 📊 Dashboard
-│   └── Sales_Dashboard.twbx          # Packaged Tableau workbook (open directly)
-│
-├── 📂 Data/
-│   ├── Orders.csv                    # 2014 orders (1,993 rows)
-│   ├── Orders_2015.csv               # 2015 orders (2,102 rows)
-│   ├── Orders_2016.csv               # 2016 orders (2,587 rows)
-│   ├── Order_2017.csv                # 2017 orders (3,312 rows)
-│   ├── Returns.csv                   # 296 returned order IDs
-│   └── Managers.csv                  # Region → Manager mapping
-│
-├── 📸 Screenshots/
-│   └── Sales_Dashbaord.png           # Full dashboard screenshot
-│
-├── 📓 Notebooks/
-│   └── EDA.ipynb                     # Exploratory analysis (Python/pandas)
-│
-└── README.md
-```
-
 ---
 
 ## 🔍 Dashboard Overview
