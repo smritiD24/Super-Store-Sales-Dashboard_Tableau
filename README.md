@@ -183,7 +183,7 @@ Standard Class dominates. Same Day is a small but growing premium offering.
 
 ---
 
-## 🚨 Top Actionable Findings
+## Top Actionable Findings
 
 1. **Stop discounting above 20%.** Orders with >20% discount are loss-making on average. This is destroying ~$100K in potential profit annually.
 2. **Tables is the biggest single sub-category loss-maker.** −$17,725 over 4 years. Revisit pricing or exit this sub-category.
@@ -194,16 +194,15 @@ Standard Class dominates. Same Day is a small but growing premium offering.
 
 ---
 
-## 🛠️ Tools & Tech Stack
+## Tools & Tech Stack
 
 - **Visualization:** Tableau Desktop
 - **Data:** CSV (cleaned, split by year)
-- **Analysis:** Python / pandas (EDA notebook)
 - **Charts used:** Bar charts, Scatter plot, Heatmap, Histogram (Profit Bins), Word Cloud, Parameter-driven filters
 
 ---
 
-## 🗂️ Data Dictionary
+## Data Dictionary
 
 | Field | Description |
 |---|---|
@@ -224,22 +223,13 @@ Standard Class dominates. Same Day is a small but growing premium offering.
 
 ---
 
-## ▶️ How to Open the Dashboard
+## How to Open the Dashboard
 
 1. Download and install [Tableau Public](https://public.tableau.com/en-us/s/download) (free)
 2. Open `Sales_Dashboard.twbx`
 3. All data is embedded — no extra setup needed
 4. Use the **Category**, **Sub-Category**, and **Segment** filters in the right panel
 5. Adjust the **Top-N** slider to control how many products appear in the product revenue chart
-
-
----
-
-## 🛠️ Tools Used
-
-- **Tableau Desktop** — data modeling, visualizations
-- **CSV files** — raw data source (no SQL server required)
-- Dataset inspired by the MySQL Sample Database (Classic Models)
 
 ---
 
