@@ -1,4 +1,4 @@
-# 📊 Superstore Sales Dashboard (2014–2017)
+# 📊 Superstore Sales Dashboard 
 
 > An interactive Tableau dashboard analyzing **9,994 orders** across 4 years, 3 product categories, 4 US regions, and 3 customer segments — surfacing revenue trends, profitability gaps, discount risks, and regional performance.
 
@@ -263,6 +263,17 @@ Standard Class dominates. Same Day is a small but growing premium offering.
 
 ---
 
-## 📄 License
+## 🛠️ Tools Used
 
-This project uses the publicly available [Tableau Superstore dataset](https://www.tableau.com/). For educational and portfolio use only.
+- **Tableau Desktop** — data modeling, visualizations
+- **CSV files** — raw data source (no SQL server required)
+- Dataset inspired by the MySQL Sample Database (Classic Models)
+
+---
+
+## 📚 Reference
+
+Dashboard layout and visual concepts inspired by a guided Power BI tutorial from WsCube Tech, Youtube.
+
+
+
